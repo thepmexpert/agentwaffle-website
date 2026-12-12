@@ -1,0 +1,6 @@
+{
+  "name": "Agent Waffle",
+  "description": "The local-first, human-governed AI project management companion for Slack, trackers, and MCP agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
